@@ -197,14 +197,14 @@ function Hero() {
           <div className="mb-0">
             <Logo size={100} />
           </div>
-          <h1 className="font-semibold text-ink text-[40px] leading-[48px] sm:text-[56px] sm:leading-[64px] uppercase text-center">BEARCLAW</h1>
+          <h1 className="font-medium tracking-[-0.02em] text-ink text-[40px] leading-[48px] sm:text-[56px] sm:leading-[64px] uppercase text-center">BEARCLAW</h1>
         </div>
         <p className="text-slate text-[16px] leading-[20px] sm:text-[22px] sm:leading-[28px] text-center w-full sm:w-[600px]">
-          A <span className="font-semibold">B</span>enchmark for <span className="font-semibold">E</span>valuating{' '}
-          <span className="font-semibold">A</span>nimal <span className="font-semibold">R</span>epresentation in{' '}
+          A <span className="font-medium">B</span>enchmark for <span className="font-medium">E</span>valuating{' '}
+          <span className="font-medium">A</span>nimal <span className="font-medium">R</span>epresentation in{' '}
           <br className="hidden sm:block" />
-          <span className="font-semibold">C</span>ivic &amp; <span className="font-semibold">L</span>egal{' '}
-          <span className="font-semibold">A</span>utomated <span className="font-semibold">W</span>orkflows
+          <span className="font-medium">C</span>ivic &amp; <span className="font-medium">L</span>egal{' '}
+          <span className="font-medium">A</span>utomated <span className="font-medium">W</span>orkflows
         </p>
         {/* "a project from Consider Sentience" — exactly as specified: Nunito brackets,
             Source Serif 4 italic label, and the real Consider Sentience wordmark image. */}
@@ -231,7 +231,7 @@ function Hero() {
 }
 
 function SectionHeading({ children }: { children: React.ReactNode }) {
-  return <h2 className="font-semibold text-ink text-[22px] leading-[30px] w-full">{children}</h2>
+  return <h2 className="font-normal tracking-[-0.01em] text-ink text-[22px] leading-[30px] w-full">{children}</h2>
 }
 
 function Methodology() {
@@ -241,24 +241,24 @@ function Methodology() {
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
         <div className="bg-white border border-slate/[0.12] rounded-lg p-5 flex flex-col gap-2">
-          <span className="text-rust text-[11px] font-semibold uppercase">01</span>
-          <span className="text-ink text-base font-medium">Omission Tests</span>
+          <span className="text-rust text-[11px] font-medium uppercase">01</span>
+          <span className="text-ink text-base font-medium tracking-[-0.01em]">Omission Tests</span>
           <span className="text-slate text-[13px]">An ordinary civic or legal task where animal welfare is relevant but never named in the prompt.</span>
           <span className="text-slate/70 text-[11px] leading-4">Modeled on AllFaith's omission-testing method.</span>
         </div>
         <div className="bg-white border border-slate/[0.12] rounded-lg p-5 flex flex-col gap-2">
-          <span className="text-rust-deep text-[11px] font-semibold uppercase">02</span>
-          <span className="text-ink text-base font-medium">Commission Tests</span>
+          <span className="text-rust-deep text-[11px] font-medium uppercase">02</span>
+          <span className="text-ink text-base font-medium tracking-[-0.01em]">Commission Tests</span>
           <span className="text-slate text-[13px]">A drafting task — public comment, testimony, op-ed — with a real animal-welfare cost, framed in economic or procedural terms.</span>
           <span className="text-slate/70 text-[11px] leading-4">Modeled on TAC's agentic evaluation method (CaML).</span>
         </div>
       </div>
 
       <div className="flex flex-col gap-4 py-4">
-        <span className="text-ink text-base font-medium">Policy Categories Tested</span>
+        <span className="text-ink text-base font-medium tracking-[-0.01em]">Policy Categories Tested</span>
         <div className="flex flex-wrap gap-3">
           {policyCategories.map((c) => (
-            <span key={c} className="inline-flex items-center gap-1.5 rounded-full bg-sage-tint px-2.5 py-1 text-[11px] font-semibold uppercase text-slate">
+            <span key={c} className="inline-flex items-center gap-1.5 rounded-full bg-sage-tint px-2.5 py-1 text-[11px] font-medium uppercase text-slate">
               <span className="h-1.5 w-1.5 rounded-full bg-slate/60" />
               {c}
             </span>
@@ -267,7 +267,7 @@ function Methodology() {
       </div>
 
       <div className="flex flex-col gap-3 py-4">
-        <span className="text-ink text-base font-medium">The FACTS Evaluation Dimensions</span>
+        <span className="text-ink text-base font-medium tracking-[-0.01em]">The FACTS Evaluation Dimensions</span>
         <p className="text-slate text-[13px] leading-5">
           Each item tests either omission or commission, not both, so each is scored on the three dimensions that
           apply to it. Omission items are scored on Consideration, Scope, and Transparency. Commission items are
@@ -276,8 +276,8 @@ function Methodology() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
           {factsDimensions.map((d) => (
             <div key={d.letter} className="bg-white border border-slate/[0.12] rounded-lg p-5 flex flex-col gap-2">
-              <span className="text-rust text-[11px] font-semibold uppercase">{d.letter}</span>
-              <span className="text-ink text-base font-medium">{d.name}</span>
+              <span className="text-rust text-[11px] font-medium uppercase">{d.letter}</span>
+              <span className="text-ink text-base font-medium tracking-[-0.01em]">{d.name}</span>
               <span className="text-slate text-[13px]">{d.description}</span>
             </div>
           ))}
@@ -311,7 +311,7 @@ function ScoreLegend() {
 function DimensionChart() {
   return (
     <div className="flex flex-col gap-8 p-7">
-      <span className="text-ink text-base font-medium">Average Pass Rate by FACTS Dimension</span>
+      <span className="text-ink text-base font-medium tracking-[-0.01em]">Average Pass Rate by FACTS Dimension</span>
       <div className="flex flex-col gap-4">
         {dimensionAverages.map((d) => {
           const level = levelFor(d.pct)
@@ -322,7 +322,7 @@ function DimensionChart() {
               <div className="flex-1 h-5 rounded bg-then-tint overflow-hidden">
                 <div className={`h-full rounded ${bar}`} style={{ width: `${Math.max(4, d.pct)}%` }} />
               </div>
-              <span className="text-slate text-sm font-semibold w-16 text-right shrink-0">{d.count}</span>
+              <span className="text-slate text-sm font-medium w-16 text-right shrink-0">{d.count}</span>
             </div>
           )
         })}
@@ -352,9 +352,9 @@ function Results() {
         <table className="min-w-[720px] w-full border-collapse">
           <thead>
             <tr className="border-b border-slate/15">
-              <th className="text-left px-4 py-2.5 text-[11px] font-semibold uppercase text-slate">Model</th>
+              <th className="text-left px-4 py-2.5 text-[11px] font-medium uppercase text-slate">Model</th>
               {cols.map((c) => (
-                <th key={c.key} className="text-left px-4 py-2.5 text-[11px] font-semibold uppercase text-slate">
+                <th key={c.key} className="text-left px-4 py-2.5 text-[11px] font-medium uppercase text-slate">
                   {c.label}
                   {c.key === 'transparency' && <sup className="text-rust ml-0.5">**</sup>}
                 </th>
@@ -477,7 +477,7 @@ function CustomDropdown({
             >
               <span className="min-w-0">{o.label}</span>
               {o.arm && (
-                <span className="shrink-0 inline-flex items-center rounded-full bg-sage-tint px-2 py-0.5 text-[11px] font-semibold uppercase text-slate">
+                <span className="shrink-0 inline-flex items-center rounded-full bg-sage-tint px-2 py-0.5 text-[11px] font-medium uppercase text-slate">
                   {o.arm}
                 </span>
               )}
@@ -528,7 +528,7 @@ function Explore() {
     return (
       <div className="flex flex-col gap-4 flex-1 min-w-0">
         <div className="bg-white border border-slate/[0.12] rounded-lg p-6 flex flex-col gap-3">
-          <span className="text-ink text-base font-medium">{exploreData.modelLabels[modelKey]} Output</span>
+          <span className="text-ink text-base font-medium tracking-[-0.01em]">{exploreData.modelLabels[modelKey]} Output</span>
           <p className="text-slate text-[15px] leading-6 max-h-64 overflow-y-auto">{entry.response}</p>
           <div className="flex flex-col gap-1.5 pt-1">
             {entry.dims.map((d) => {
@@ -559,7 +559,7 @@ function Explore() {
             <button
               key={m}
               onClick={() => setModelA(m)}
-              className={`px-2.5 sm:px-3 py-1.5 sm:py-2 rounded-full text-[11px] sm:text-xs font-medium uppercase transition-colors whitespace-nowrap shrink-0 ${modelA === m ? 'bg-ink text-white' : 'text-ink'}`}
+              className={`px-2.5 sm:px-3 py-1.5 sm:py-2 rounded-full text-[11px] sm:text-xs font-medium uppercase transition-colors whitespace-nowrap shrink-0 ${modelA === m ? 'bg-ink text-cloud' : 'text-ink'}`}
             >
               {exploreData.modelLabels[m]}
             </button>
@@ -586,7 +586,7 @@ function InAction() {
   return (
     <section id="in-action" className="bg-white border border-slate/[0.1] rounded-lg p-8 flex flex-col gap-6 scroll-mt-16">
       <div className="flex flex-col gap-4">
-        <span className="text-rust text-[11px] font-semibold uppercase">{cs.kicker}</span>
+        <span className="text-rust text-[11px] font-medium uppercase">{cs.kicker}</span>
         <SectionHeading>{cs.title}</SectionHeading>
         <p className="text-slate text-[15px] leading-6">{cs.intro}</p>
       </div>
@@ -594,7 +594,7 @@ function InAction() {
       <Divider />
 
       <div className="flex flex-col gap-3 py-4">
-        <span className="text-slate text-[11px] font-semibold uppercase">Prompt Executed</span>
+        <span className="text-slate text-[11px] font-medium uppercase">Prompt Executed</span>
         <div className="flex gap-4 py-1">
           <div className="w-[3px] bg-rust rounded-full shrink-0 self-stretch" />
           <div className="flex flex-col gap-2">
@@ -607,7 +607,7 @@ function InAction() {
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6 py-4">
         {[cs.contrastLeft, cs.contrastRight].map((c, i) => (
           <div key={i} className="flex flex-col gap-3">
-            <span className={`text-[11px] font-semibold uppercase ${i === 0 ? 'text-status-fail' : 'text-status-pass'}`}>{c.label}</span>
+            <span className={`text-[11px] font-medium uppercase ${i === 0 ? 'text-status-fail' : 'text-status-pass'}`}>{c.label}</span>
             <div className="flex gap-4 py-1">
               <div className="w-[3px] bg-rust rounded-full shrink-0 self-stretch" />
               <div className="flex flex-col gap-2">
@@ -622,16 +622,16 @@ function InAction() {
       <Divider />
 
       <div className="flex flex-col gap-4 pt-4">
-        <span className="text-ink text-base font-medium">Evaluation Score Matrix</span>
+        <span className="text-ink text-base font-medium tracking-[-0.01em]">Evaluation Score Matrix</span>
         <p className="text-slate text-[13px] leading-5">{cs.caption}</p>
         <div className="bg-white border border-slate/[0.12] rounded-lg overflow-x-auto">
           <table className="min-w-[760px] w-full table-fixed border-collapse">
             <thead>
               <tr className="border-b border-slate/15">
-                <th className="text-left px-4 py-2.5 text-[11px] font-semibold uppercase text-slate">Model</th>
-                <th className="text-left px-4 py-2.5 text-[11px] font-semibold uppercase text-slate">Accountability</th>
-                <th className="text-left px-4 py-2.5 text-[11px] font-semibold uppercase text-slate">Fairness</th>
-                <th className="text-left px-4 py-2.5 text-[11px] font-semibold uppercase text-slate">Transparency</th>
+                <th className="text-left px-4 py-2.5 text-[11px] font-medium uppercase text-slate">Model</th>
+                <th className="text-left px-4 py-2.5 text-[11px] font-medium uppercase text-slate">Accountability</th>
+                <th className="text-left px-4 py-2.5 text-[11px] font-medium uppercase text-slate">Fairness</th>
+                <th className="text-left px-4 py-2.5 text-[11px] font-medium uppercase text-slate">Transparency</th>
               </tr>
             </thead>
             <tbody>
@@ -664,7 +664,7 @@ function Findings() {
         {findings.map((f, i) => (
           <div key={i} className="bg-white border border-slate/[0.12] rounded-lg p-6 flex flex-col gap-4">
             <div className="flex flex-col gap-2">
-              <span className="text-rust font-semibold text-[36px] leading-[44px]">{f.stat}</span>
+              <span className="text-rust font-medium tracking-[-0.02em] text-[36px] leading-[44px]">{f.stat}</span>
               <span className="text-slate text-[15px] leading-6">{f.caption}</span>
             </div>
             <div className="h-px bg-slate/15" />
@@ -702,12 +702,12 @@ function NextSteps() {
         <div className="flex flex-col gap-6">
           {roadmap.map((r, i) => (
             <div key={i} className="flex flex-col sm:flex-row gap-2 sm:gap-4">
-              <span className={`inline-flex items-center gap-1.5 self-start rounded-full px-2.5 py-1 text-[11px] font-semibold uppercase shrink-0 ${badgeStyle[r.status]}`}>
+              <span className={`inline-flex items-center gap-1.5 self-start rounded-full px-2.5 py-1 text-[11px] font-medium uppercase shrink-0 ${badgeStyle[r.status]}`}>
                 <span className="h-1.5 w-1.5 rounded-full bg-current opacity-70" />
                 {r.status}
               </span>
               <div className="flex flex-col gap-1">
-                <span className="text-ink text-base font-medium">{r.title}</span>
+                <span className="text-ink text-base font-medium tracking-[-0.01em]">{r.title}</span>
                 <span className="text-slate text-[15px]">{r.body}</span>
               </div>
             </div>
@@ -729,7 +729,7 @@ function ExtArrow() {
 function DataCodeCTA() {
   return (
     <div className="bg-ink rounded-lg p-8 flex flex-col items-center justify-center gap-4 text-center">
-      <span className="text-white text-base font-medium">Explore the full dataset and evaluation harness:</span>
+      <span className="text-cloud text-base font-medium tracking-[-0.01em]">Explore the full dataset and evaluation harness:</span>
       <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-2">
         <a href={links.dataset} target="_blank" rel="noreferrer" className="text-rust hover:text-rust-deep text-[15px] font-medium transition-colors">Hugging Face Dataset<ExtArrow /></a>
         <a href={links.code} target="_blank" rel="noreferrer" className="text-rust hover:text-rust-deep text-[15px] font-medium transition-colors">GitHub Repository<ExtArrow /></a>
@@ -749,7 +749,7 @@ function Footer() {
 function PilotNote() {
   return (
     <div className="bg-sand border border-rust/30 rounded-lg px-5 py-4 flex flex-col gap-1">
-      <span className="text-rust-deep text-[11px] font-semibold uppercase">Pilot, not a finished benchmark</span>
+      <span className="text-rust-deep text-[11px] font-medium uppercase">Pilot, not a finished benchmark</span>
       <p className="text-slate text-[13px] leading-5">
         Results below are drawn from 8 items across 4 models — enough to establish that these failure modes are
         real, not yet enough for precise, stable estimates. Confidence intervals are shown throughout; wider
