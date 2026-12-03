@@ -6,4 +6,6 @@ body {
   margin: 0;
   background-color: var(--color-cloud);
   -webkit-font-smoothing: antialiased;
+  /* Letter spacing hierarchy from cs-design-system: body -0.5%, headings -1%, big headlines -2%. */
+  letter-spacing: var(--tracking-body, -0.005em);
 }
